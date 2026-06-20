@@ -37,3 +37,4 @@ LLM application development · Anthropic / Claude API · Prompt engineering · R
 
 ### Interests
 Rust · Systems programming · Machine learning
+
